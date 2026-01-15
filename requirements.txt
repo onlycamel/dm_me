@@ -1,0 +1,9 @@
+playwright
+duckduckgo-search
+pandas
+beautifulsoup4
+lxml
+nameparser
+DrissionPage
+curl_cffi
+beautifulsoup4

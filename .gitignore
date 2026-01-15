@@ -1,0 +1,21 @@
+# Python System Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# Data Files (Don't upload your leads!)
+input/
+output/
+*.csv
+*.xlsx
+*.json
+
+# Logs and OS Junk
+*.log
+.DS_Store
+Thumbs.db
